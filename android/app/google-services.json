@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "709191300658",
+    "project_id": "wishtrip-c63c2",
+    "storage_bucket": "wishtrip-c63c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709191300658:android:c7bdda00a825d47a4a6e2b",
+        "android_client_info": {
+          "package_name": "com.example.wishtrip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfY28WZ01-hct36AKCnsZMt-tzNiJqfE4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
